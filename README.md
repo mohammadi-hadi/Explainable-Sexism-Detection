@@ -48,7 +48,7 @@ If you use this code or data, please cite **both** the paper and this code archi
 
 @software{mohammadi_explainable_sexism_detection_2026,
   author    = {Mohammadi, Hadi and Giachanou, Anastasia and Bagheri, Robert A.},
-  title     = {A Transparent Pipeline for Identifying Sexism in Social Media},
+  title     = {A Transparent Pipeline for Identifying Sexism in Social Media: Combining Explainability with Model Prediction},
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.0-thesis},
@@ -61,7 +61,7 @@ If you use this code or data, please cite **both** the paper and this code archi
 
 ## Overview
 
-This repository contains the code, notebooks, data derivatives, and figures behind the transparent sexism-detection pipeline: BERT-based classifiers on EXIST 2023/2024 tweets, SHAP token attributions (overall, per language, and per annotator demographic group), and an ensemble combining ML and DL approaches. It supports reproducing the SHAP and demographic analyses reported in the paper.
+This repository contains the code, notebooks, data derivatives, and figures behind the transparent sexism-detection pipeline: BERT-based classifiers on EXIST 2023/2024 tweets, SHAP token attributions (overall, per language, and per annotator demographic group), and the CustomBERT ensemble of three multilingual transformers (BERT, XLM-RoBERTa and DistilBERT). It supports reproducing the SHAP and demographic analyses reported in the paper.
 
 ## Key Features
 
@@ -72,7 +72,7 @@ This repository contains the code, notebooks, data derivatives, and figures behi
 
 <div align="center">
 <img src="figures/model.png" alt="Model Architecture" width="500"/>
-<br><i>Ensemble model architecture combining ML and DL approaches</i>
+<br><i>CustomBERT: three multilingual transformers (BERT, XLM-RoBERTa and DistilBERT) concatenated and passed to a CNN classifier</i>
 </div>
 
 ## Quick Start
