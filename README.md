@@ -60,10 +60,10 @@ This repository contains the code, notebooks, data derivatives, and figures behi
 
 ## Key Features
 
-- **Transparent detection pipeline** with interpretable predictions
-- **Analysis of linguistic patterns** associated with sexist content
-- **Comparison of explanation methods** (SHAP vs LIME) for text classification
-- **Human evaluation** of model explanations
+- **Transparent detection pipeline**: an ensemble of multilingual BERT models with interpretable predictions
+- **SHAP token attributions** overall, per language and per annotator demographic group
+- **Sexism Scores**: a graded score built from model predictions and SHAP values, beyond a yes/no label
+- **Linguistic analysis of sexist posts**: text length, frequent words and bigrams, and sentiment per sexism category (Section 4.1 of the paper)
 
 <div align="center">
 <img src="figures/model.png" alt="Model Architecture" width="500"/>
