@@ -28,6 +28,8 @@
 
 Sexism detection on social media is a high-stakes content-moderation task where transparency in model decisions is essential for moderators to verify and trust the system. This work develops a transparent pipeline that combines BERT-based classification with SHAP explanations and feature selection, allowing moderators to inspect the lexical and contextual cues that drove each prediction. Evaluated on benchmark datasets, the pipeline achieves competitive accuracy while exposing the words and phrases responsible for each decision.
 
+**Main result:** on the EDOS tasks A, B and C (binary, 4-class and 11-class sexism labels), the CustomBERT ensemble beat each single model; on binary detection (Task A) it reached accuracy 0.79 and F1 0.76 (Table 6 of the paper).
+
 ## Citation
 
 If you use this code or data, please cite **both** the paper and this code archive:
@@ -38,6 +40,9 @@ If you use this code or data, please cite **both** the paper and this code archi
   author        = {Mohammadi, Hadi and Giachanou, Anastasia and Bagheri, Robert A.},
   year          = {2024},
   journal       = {Applied Sciences},
+  volume        = {14},
+  number        = {19},
+  pages         = {8620},
   doi           = {10.3390/app14198620}
 }
 
