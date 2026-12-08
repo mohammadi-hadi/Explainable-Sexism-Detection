@@ -61,7 +61,7 @@ If you use this code or data, please cite **both** the paper and this code archi
 
 ## Overview
 
-This repository contains the code, notebooks, data derivatives, and figures behind the transparent sexism-detection pipeline: BERT-based classifiers on EXIST 2023/2024 tweets, SHAP token attributions (overall, per language, and per annotator demographic group), and the CustomBERT ensemble of three multilingual transformers (BERT, XLM-RoBERTa and DistilBERT). It supports reproducing the SHAP and demographic analyses reported in the paper.
+This repository contains the code, notebooks, data derivatives, and figures behind the transparent sexism-detection pipeline: BERT-based classifiers on EXIST 2023/2024 tweets, SHAP token attributions (overall, per language, and per annotator demographic group), and the CustomBERT ensemble of three multilingual transformers (BERT, XLM-RoBERTa and DistilBERT). It supports reproducing the SHAP analyses reported in the paper.
 
 ## Key Features
 
@@ -135,7 +135,7 @@ Explainable-Sexism-Detection/
 
 ## Data
 
-`data/` holds the aggregate results the paper is drawn from: SHAP token importances overall, per language and per annotator demographic group. Those are word-and-score tables, and the figures and tables in the paper can be reproduced from them directly.
+`data/` holds aggregate results: SHAP token importances overall, per language and per annotator demographic group. Those are word-and-score tables, and the figures and tables in the paper can be reproduced from them directly.
 
 The EXIST and EDOS corpora themselves are **not** in this repository. Their organisers release them to registered participants under their own terms, and the files carry live account names and per-annotator demographic records. `data/README.md` lists what was removed and how to obtain it from the source; `data/ethics_reference.md` carries the ethics statement.
 
